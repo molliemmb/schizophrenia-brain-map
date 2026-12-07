@@ -17,6 +17,7 @@ In this project, I visualize which brain regions are most consistently associate
 | `schizophrenia_visualization.ipynb` | The Jupyter notebook with all the code, explanations and figures of the project |
 | `schizophrenia_uniformity-test_z_FDR_0.01.nii.gz` | The schizophrenia map from Neurosynth (uniformity test, corrected with FDR 0.01), which shows the brain regions associated with schizophrenia |
 | `anatomical.nii.gz` | The anatomical brain scan from Neurosynth, used as the background for the brain figure |
+| `Screenshot 2026-12-07 215220.png` | Screenshot of my pull request with a code review for a classmate's repository (molliemmb/Fmri-visualization) |
 | `README.md` | This file, which describes the project |
 
 ## Python packages used
