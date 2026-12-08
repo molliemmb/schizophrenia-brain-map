@@ -1,0 +1,18 @@
+Feedback on your schizophrenia project
+Hi Anna!
+I found yoy explanatioons very helpful as you describe not only what the code does but also the reasoning behind your choices
+Something i liked was that your use of glob.glob () and os.path.join () to locate the MRI files automatically. I also think your distinction
+between plural and singular variable names (anatomical_files and anatomical_file) made the code easy to follow
+
+Another thing i liked was your interpretation of the histogram, especially your explanation of why the distribution starts around 3.5 rather
+than 0. 
+
+A few suggestions:
+In your code cell "locating the data files", you could consider adding a conditional statement to check whether the files have been found, 
+before accessing the lists with []. Although your code works correctly, this would make it easier for someone else to identify the problem
+if the required files are missing
+
+When i read the histogram i think it could be interesting to add a line indicating the mean or median Z-score, Since you identified the distribution
+as right skewed, this could complement your interpretation of the distribution
+
+Overall, i think you did a really great job with this code. It was genuinely easy to follow and i really enjoyed your approach
